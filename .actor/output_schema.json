@@ -1,0 +1,6 @@
+{
+	"actorOutputSchemaVersion": 1,
+	"title": "Github Issue Labels Sync output",
+	"description": "This Actor writes nothing to its default dataset or key-value store. It is a pure action: it reads the issue labels (name, color, description) of the source GitHub repository and, in each target repository, creates missing labels (`createMissing`), updates labels with the same name but different color/description (`updateDifferent`) and optionally deletes labels not present in the source (`deleteExtra`). Progress is reported only in the run log.",
+	"properties": {}
+}
